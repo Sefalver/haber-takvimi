@@ -1,0 +1,27 @@
+name: Haberleri hazırla
+on:
+  workflow_dispatch:
+  schedule: # UTC. ABD verileri New York saatiyle 08:30-10:00 ve 14:00'te açıklanır (yaz ve kış saatini kapsar).
+    - cron: '47 12,13,14,15 * * 1-5'
+    - cron: '17 19 * * 1-5'
+    - cron: '23 5 * * *'
+permissions:
+  contents: write
+concurrency: haberler
+jobs:
+  hazirla:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: node guncelle.js
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+      - name: Değiştiyse kaydet
+        run: |
+          git add haberler.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Haberleri güncelle"
+          git push

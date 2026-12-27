@@ -1,0 +1,40 @@
+{
+  "_not": "ABD resmî açıklama takvimi. tarih[yıl] = ocaktan aralığa gün numaraları (0 = yok). Her yıl ekimde yeni yılın belgesi yayımlanır, buraya eklenir.",
+  "_kaynak": {
+    "2027": "https://www.whitehouse.gov/wp-content/uploads/2026/10/FY2027-PFEI.pdf",
+    "fomc": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "yayinlar": [
+    { "id": "istihdam", "saat": "08:30", "tarih": { "2027": [8, 5, 5, 2, 7, 4, 2, 6, 3, 8, 5, 3] }, "olaylar": [
+      { "title": "Non-Farm Employment Change", "seri": "PAYEMS", "units": "chg", "format": "bin", "impact": "High" },
+      { "title": "Unemployment Rate", "seri": "UNRATE", "units": "lin", "format": "yuzde1", "impact": "High" },
+      { "title": "Average Hourly Earnings y/y", "seri": "CES0500000003", "units": "pc1", "format": "yuzde1", "impact": "Medium" } ] },
+    { "id": "cpi", "saat": "08:30", "tarih": { "2027": [13, 11, 10, 13, 12, 10, 14, 11, 14, 14, 10, 10] }, "olaylar": [
+      { "title": "CPI y/y", "seri": "CPIAUCSL", "units": "pc1", "format": "yuzde1", "impact": "High" },
+      { "title": "Core CPI y/y", "seri": "CPILFESL", "units": "pc1", "format": "yuzde1", "impact": "High" } ] },
+    { "id": "ppi", "saat": "08:30", "tarih": { "2027": [14, 12, 12, 14, 13, 11, 15, 10, 10, 15, 12, 15] }, "olaylar": [
+      { "title": "PPI m/m", "seri": "PPIFIS", "units": "pch", "format": "yuzde1", "impact": "Medium" } ] },
+    { "id": "gdp", "saat": "08:30", "release_id": 53, "ayniKalabilir": true, "tarih": { "2027": [28, 25, 31, 29, 27, 25, 29, 25, 30, 28, 24, 22] }, "olaylar": [
+      { "title": "GDP q/q", "seri": "A191RL1Q225SBEA", "units": "lin", "format": "yuzde1", "impact": "High" } ] },
+    { "id": "pce", "saat": "08:30", "tarih": { "2027": [28, 25, 31, 29, 27, 25, 29, 25, 30, 28, 24, 22] }, "olaylar": [
+      { "title": "Core PCE Price Index y/y", "seri": "PCEPILFE", "units": "pc1", "format": "yuzde1", "impact": "High" } ] },
+    { "id": "perakende", "saat": "08:30", "tarih": { "2027": [15, 17, 16, 16, 14, 16, 16, 16, 16, 15, 16, 15] }, "olaylar": [
+      { "title": "Retail Sales m/m", "seri": "RSAFS", "units": "pch", "format": "yuzde1", "impact": "Medium" } ] },
+    { "id": "sanayi", "saat": "09:15", "tarih": { "2027": [15, 17, 15, 15, 17, 16, 16, 17, 16, 18, 17, 16] }, "olaylar": [
+      { "title": "Industrial Production m/m", "seri": "INDPRO", "units": "pch", "format": "yuzde1", "impact": "Low" } ] },
+    { "id": "insaat", "saat": "08:30", "tarih": { "2027": [20, 18, 17, 20, 18, 17, 20, 17, 21, 19, 17, 16] }, "olaylar": [
+      { "title": "Housing Starts", "seri": "HOUST", "units": "lin", "format": "milyon", "impact": "Low" } ] },
+    { "id": "yenikonut", "saat": "10:00", "tarih": { "2027": [27, 24, 23, 23, 25, 24, 26, 24, 24, 26, 24, 22] }, "olaylar": [
+      { "title": "New Home Sales", "seri": "HSN1F", "units": "lin", "format": "bin", "impact": "Low" } ] },
+    { "id": "dayanikli", "saat": "08:30", "enErkenGun": 15, "tarih": { "2027": [27, 25, 25, 27, 27, 25, 28, 25, 27, 27, 24, 22] }, "olaylar": [
+      { "title": "Durable Goods Orders m/m", "seri": "DGORDER", "units": "pch", "format": "yuzde1", "impact": "Medium" } ] },
+    { "id": "ticaret", "saat": "08:30", "tarih": { "2027": [7, 4, 9, 6, 5, 9, 7, 5, 8, 6, 4, 7] }, "olaylar": [
+      { "title": "Trade Balance", "seri": "BOPGSTB", "units": "lin", "format": "milyar", "impact": "Low" } ] },
+    { "id": "acikis", "saat": "10:00", "release_id": 192, "olaylar": [
+      { "title": "JOLTS Job Openings", "seri": "JTSJOL", "units": "lin", "format": "milyon", "impact": "Medium" } ] },
+    { "id": "issizlik-basvuru", "saat": "08:30", "haftalik": 4, "olaylar": [
+      { "title": "Unemployment Claims", "seri": "ICSA", "units": "lin", "format": "tamBin", "impact": "Medium" } ] }
+  ],
+  "haftalikKayma": { "2027-11-11": "2027-11-10", "2027-11-25": "2027-11-24" },
+  "fomc": ["2026-12-09", "2027-01-27", "2027-03-17", "2027-04-28", "2027-06-09", "2027-07-28", "2027-09-15", "2027-10-27", "2027-11-17"]
+}
