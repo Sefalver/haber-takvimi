@@ -82,7 +82,7 @@ async function uret(key, simdi = new Date(), { geri = 10, ileri = 35 } = {}) {
   let n = 0; await Promise.all(Array.from({ length: 4 }, async () => { while (n < isler.length) { const i = isler[n++]; try { await i(); } catch (e) { hatalar.push(e.message); } } }));
   if (hatalar.length) console.error('[takvim]', hatalar.join(' | '));
   if (!events.length || hatalar.length > isler.length / 2) throw new Error('takvim üretilemedi');
-  events.sort((a, b) => new Date(a.date) - new Date(b.date) || ONEM[a.impact] - ONEM[b.impact]);
+  events.sort((a, b) => new Date(a.date) - new Date(b.date) || ONEM[a.impact] - ONEM[b.impact] || (a.title < b.title ? -1 : 1));
   const sonYil = Math.max(...Object.keys(VERI.yayinlar[0].tarih).map(Number));
   if (son > `${sonYil}-12-31`) console.error(`[takvim] ${sonYil + 1} tarihleri takvim_us.json'a eklenmeli.`);
   return { surum: 1, uretildi: simdi.toISOString(), kapsam: ['USD'], tam: !hatalar.length, events };
