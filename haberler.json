@@ -1,31 +1,11 @@
 {
  "surum": 1,
- "uretildi": "2026-12-27T14:17:59.280Z",
+ "uretildi": "2026-12-28T14:32:05.688Z",
  "kapsam": [
   "USD"
  ],
  "tam": true,
  "events": [
-  {
-   "title": "Unemployment Claims",
-   "country": "USD",
-   "date": "2026-12-17T08:30:00-05:00",
-   "impact": "Medium",
-   "forecast": "",
-   "previous": "195K",
-   "actual": "181K",
-   "kiyas": "onceki"
-  },
-  {
-   "title": "Housing Starts",
-   "country": "USD",
-   "date": "2026-12-17T08:30:00-05:00",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "1.28M",
-   "actual": "1.19M",
-   "kiyas": "onceki"
-  },
   {
    "title": "Core PCE Price Index y/y",
    "country": "USD",
