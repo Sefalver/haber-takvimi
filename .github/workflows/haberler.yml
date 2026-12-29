@@ -4,6 +4,7 @@ on:
   schedule: # UTC. ABD verileri New York saatiyle 08:30-10:00 ve 14:00'te açıklanır (yaz ve kış saatini kapsar).
     - cron: '47 12,13,14,15 * * 1-5'
     - cron: '17 19 * * 1-5'
+    - cron: '19 7,10 * * 1-5' # İngiltere (Londra 07:00) ve Avrupa (Brüksel 11:00)
     - cron: '23 5 * * *'
 permissions:
   contents: write
@@ -13,13 +14,16 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0, etiket değil özet: etiket sonradan değiştirilebilir
       - run: node guncelle.js
         env:
-          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+          BLS_API_KEY: ${{ secrets.BLS_API_KEY }}
+          BEA_API_KEY: ${{ secrets.BEA_API_KEY }}
+          CENSUS_API_KEY: ${{ secrets.CENSUS_API_KEY }}
       - name: Değiştiyse kaydet
+        if: always() # tarih uyarısı verse de yeni haberler yayımlansın
         run: |
-          git add haberler.json
+          git add haberler.json takvim_us.json
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
