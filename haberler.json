@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "uretildi": "2026-12-30T12:57:04.301Z",
+ "uretildi": "2026-12-31T00:30:47.709Z",
  "kapsam": [
   "USD"
  ],
@@ -69,20 +69,10 @@
   {
    "title": "Unemployment Claims",
    "country": "USD",
-   "date": "2026-12-31T08:30:00-05:00",
-   "impact": "Medium",
-   "forecast": "",
-   "previous": "181K",
-   "actual": "",
-   "kiyas": "onceki"
-  },
-  {
-   "title": "Unemployment Claims",
-   "country": "USD",
    "date": "2027-01-07T08:30:00-05:00",
    "impact": "Medium",
    "forecast": "",
-   "previous": "",
+   "previous": "181K",
    "actual": "",
    "kiyas": "onceki"
   },
@@ -261,6 +251,26 @@
    "country": "USD",
    "date": "2027-01-28T08:30:00-05:00",
    "impact": "Medium",
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "kiyas": "onceki"
+  },
+  {
+   "title": "Unemployment Claims",
+   "country": "USD",
+   "date": "2027-02-04T08:30:00-05:00",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "kiyas": "onceki"
+  },
+  {
+   "title": "Trade Balance",
+   "country": "USD",
+   "date": "2027-02-04T08:30:00-05:00",
+   "impact": "Low",
    "forecast": "",
    "previous": "",
    "actual": "",
