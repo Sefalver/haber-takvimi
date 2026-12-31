@@ -1,6 +1,7 @@
 {
  "surum": 1,
- "uretildi": "2026-12-31T00:30:47.709Z",
+ "kaynak": "resmi",
+ "uretildi": "2026-12-31T15:59:44.090Z",
  "kapsam": [
   "USD"
  ],
@@ -22,7 +23,7 @@
    "date": "2026-12-23T08:30:00-05:00",
    "impact": "High",
    "forecast": "",
-   "previous": "4.3%",
+   "previous": "2.2%",
    "actual": "4.3%",
    "kiyas": "onceki"
   },
@@ -37,6 +38,26 @@
    "kiyas": "onceki"
   },
   {
+   "title": "Unemployment Claims",
+   "country": "USD",
+   "date": "2026-12-23T08:30:00-05:00",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "181K",
+   "actual": "181K",
+   "kiyas": "onceki"
+  },
+  {
+   "title": "Continuing Claims",
+   "country": "USD",
+   "date": "2026-12-23T08:30:00-05:00",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "1.67M",
+   "actual": "1.65M",
+   "kiyas": "onceki"
+  },
+  {
    "title": "New Home Sales",
    "country": "USD",
    "date": "2026-12-23T10:00:00-05:00",
@@ -47,13 +68,13 @@
    "kiyas": "onceki"
   },
   {
-   "title": "Unemployment Claims",
+   "title": "Natural Gas Storage",
    "country": "USD",
-   "date": "2026-12-24T08:30:00-05:00",
-   "impact": "Medium",
+   "date": "2026-12-23T12:00:00-05:00",
+   "impact": "Low",
    "forecast": "",
-   "previous": "181K",
-   "actual": "181K",
+   "previous": "",
+   "actual": "",
    "kiyas": "onceki"
   },
   {
@@ -69,10 +90,60 @@
   {
    "title": "Unemployment Claims",
    "country": "USD",
+   "date": "2026-12-31T08:30:00-05:00",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "182K",
+   "actual": "188K",
+   "kiyas": "onceki"
+  },
+  {
+   "title": "Continuing Claims",
+   "country": "USD",
+   "date": "2026-12-31T08:30:00-05:00",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "1.64M",
+   "actual": "1.64M",
+   "kiyas": "onceki"
+  },
+  {
+   "title": "Natural Gas Storage",
+   "country": "USD",
+   "date": "2026-12-31T10:30:00-05:00",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": "-79B",
+   "kiyas": "onceki"
+  },
+  {
+   "title": "JOLTS Job Openings",
+   "country": "USD",
+   "date": "2027-01-05T10:00:00-05:00",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "7.74M",
+   "actual": "",
+   "kiyas": "onceki"
+  },
+  {
+   "title": "Unemployment Claims",
+   "country": "USD",
    "date": "2027-01-07T08:30:00-05:00",
    "impact": "Medium",
    "forecast": "",
-   "previous": "181K",
+   "previous": "188K",
+   "actual": "",
+   "kiyas": "onceki"
+  },
+  {
+   "title": "Continuing Claims",
+   "country": "USD",
+   "date": "2027-01-07T08:30:00-05:00",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "1.64M",
    "actual": "",
    "kiyas": "onceki"
   },
@@ -83,6 +154,16 @@
    "impact": "Low",
    "forecast": "",
    "previous": "-120.3B",
+   "actual": "",
+   "kiyas": "onceki"
+  },
+  {
+   "title": "Natural Gas Storage",
+   "country": "USD",
+   "date": "2027-01-07T10:30:00-05:00",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "-79B",
    "actual": "",
    "kiyas": "onceki"
   },
@@ -137,12 +218,52 @@
    "kiyas": "onceki"
   },
   {
+   "title": "CPI m/m",
+   "country": "USD",
+   "date": "2027-01-13T08:30:00-05:00",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "-0.1%",
+   "actual": "",
+   "kiyas": "onceki"
+  },
+  {
+   "title": "Core CPI m/m",
+   "country": "USD",
+   "date": "2027-01-13T08:30:00-05:00",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "0.2%",
+   "actual": "",
+   "kiyas": "onceki"
+  },
+  {
+   "title": "Federal Budget Balance",
+   "country": "USD",
+   "date": "2027-01-13T14:00:00-05:00",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "-182.6B",
+   "actual": "",
+   "kiyas": "onceki"
+  },
+  {
+   "title": "Core PPI m/m",
+   "country": "USD",
+   "date": "2027-01-14T08:30:00-05:00",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "0.4%",
+   "actual": "",
+   "kiyas": "onceki"
+  },
+  {
    "title": "PPI m/m",
    "country": "USD",
    "date": "2027-01-14T08:30:00-05:00",
    "impact": "Medium",
    "forecast": "",
-   "previous": "0.1%",
+   "previous": "-0.1%",
    "actual": "",
    "kiyas": "onceki"
   },
@@ -151,6 +272,26 @@
    "country": "USD",
    "date": "2027-01-14T08:30:00-05:00",
    "impact": "Medium",
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "kiyas": "onceki"
+  },
+  {
+   "title": "Continuing Claims",
+   "country": "USD",
+   "date": "2027-01-14T08:30:00-05:00",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "kiyas": "onceki"
+  },
+  {
+   "title": "Natural Gas Storage",
+   "country": "USD",
+   "date": "2027-01-14T10:30:00-05:00",
+   "impact": "Low",
    "forecast": "",
    "previous": "",
    "actual": "",
@@ -167,12 +308,22 @@
    "kiyas": "onceki"
   },
   {
+   "title": "Import Prices m/m",
+   "country": "USD",
+   "date": "2027-01-15T08:30:00-05:00",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "0.8%",
+   "actual": "",
+   "kiyas": "onceki"
+  },
+  {
    "title": "Industrial Production m/m",
    "country": "USD",
    "date": "2027-01-15T09:15:00-05:00",
    "impact": "Low",
    "forecast": "",
-   "previous": "0.1%",
+   "previous": "-0.1%",
    "actual": "",
    "kiyas": "onceki"
   },
@@ -191,6 +342,26 @@
    "country": "USD",
    "date": "2027-01-21T08:30:00-05:00",
    "impact": "Medium",
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "kiyas": "onceki"
+  },
+  {
+   "title": "Continuing Claims",
+   "country": "USD",
+   "date": "2027-01-21T08:30:00-05:00",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "kiyas": "onceki"
+  },
+  {
+   "title": "Natural Gas Storage",
+   "country": "USD",
+   "date": "2027-01-21T10:30:00-05:00",
+   "impact": "Low",
    "forecast": "",
    "previous": "",
    "actual": "",
@@ -257,10 +428,60 @@
    "kiyas": "onceki"
   },
   {
+   "title": "Continuing Claims",
+   "country": "USD",
+   "date": "2027-01-28T08:30:00-05:00",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "kiyas": "onceki"
+  },
+  {
+   "title": "Natural Gas Storage",
+   "country": "USD",
+   "date": "2027-01-28T10:30:00-05:00",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "kiyas": "onceki"
+  },
+  {
+   "title": "Employment Cost Index q/q",
+   "country": "USD",
+   "date": "2027-01-29T08:30:00-05:00",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "0.8%",
+   "actual": "",
+   "kiyas": "onceki"
+  },
+  {
+   "title": "JOLTS Job Openings",
+   "country": "USD",
+   "date": "2027-02-02T10:00:00-05:00",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "kiyas": "onceki"
+  },
+  {
    "title": "Unemployment Claims",
    "country": "USD",
    "date": "2027-02-04T08:30:00-05:00",
    "impact": "Medium",
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "kiyas": "onceki"
+  },
+  {
+   "title": "Continuing Claims",
+   "country": "USD",
+   "date": "2027-02-04T08:30:00-05:00",
+   "impact": "Low",
    "forecast": "",
    "previous": "",
    "actual": "",
@@ -275,6 +496,265 @@
    "previous": "",
    "actual": "",
    "kiyas": "onceki"
+  },
+  {
+   "title": "Natural Gas Storage",
+   "country": "USD",
+   "date": "2027-02-04T10:30:00-05:00",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "kiyas": "onceki"
   }
- ]
+ ],
+ "dunya": {
+  "kapsam": [
+   "EUR",
+   "GBP",
+   "CAD"
+  ],
+  "events": [
+   {
+    "title": "GDP m/m",
+    "country": "CAD",
+    "date": "2026-12-23T08:30:00-05:00",
+    "impact": "Medium",
+    "forecast": "",
+    "previous": "-0.3%",
+    "actual": "0.2%",
+    "kiyas": "onceki"
+   },
+   {
+    "title": "CPI Flash Estimate y/y",
+    "country": "EUR",
+    "date": "2027-01-06T11:00:00+01:00",
+    "impact": "High",
+    "forecast": "",
+    "previous": "3.7%",
+    "actual": "",
+    "kiyas": "onceki"
+   },
+   {
+    "title": "Core CPI Flash Estimate y/y",
+    "country": "EUR",
+    "date": "2027-01-06T11:00:00+01:00",
+    "impact": "High",
+    "forecast": "",
+    "previous": "2.4%",
+    "actual": "",
+    "kiyas": "onceki"
+   },
+   {
+    "title": "Unemployment Rate",
+    "country": "EUR",
+    "date": "2027-01-07T11:00:00+01:00",
+    "impact": "Low",
+    "forecast": "",
+    "previous": "6.6%",
+    "actual": "",
+    "kiyas": "onceki"
+   },
+   {
+    "title": "Employment Change",
+    "country": "CAD",
+    "date": "2027-01-08T08:30:00-05:00",
+    "impact": "High",
+    "forecast": "",
+    "previous": "23.9K",
+    "actual": "",
+    "kiyas": "onceki"
+   },
+   {
+    "title": "Unemployment Rate",
+    "country": "CAD",
+    "date": "2027-01-08T08:30:00-05:00",
+    "impact": "High",
+    "forecast": "",
+    "previous": "6.4%",
+    "actual": "",
+    "kiyas": "onceki"
+   },
+   {
+    "title": "GDP m/m",
+    "country": "GBP",
+    "date": "2027-01-15T07:00:00.000Z",
+    "impact": "Medium",
+    "forecast": "",
+    "previous": "0.0%",
+    "actual": "",
+    "kiyas": "onceki"
+   },
+   {
+    "title": "CPI y/y",
+    "country": "CAD",
+    "date": "2027-01-18T08:30:00-05:00",
+    "impact": "High",
+    "forecast": "",
+    "previous": "2.4%",
+    "actual": "",
+    "kiyas": "onceki"
+   },
+   {
+    "title": "CPI m/m",
+    "country": "CAD",
+    "date": "2027-01-18T08:30:00-05:00",
+    "impact": "Medium",
+    "forecast": "",
+    "previous": "-0.6%",
+    "actual": "",
+    "kiyas": "onceki"
+   },
+   {
+    "title": "Unemployment Rate",
+    "country": "GBP",
+    "date": "2027-01-19T07:00:00.000Z",
+    "impact": "Medium",
+    "forecast": "",
+    "previous": "4.7%",
+    "actual": "",
+    "kiyas": "onceki"
+   },
+   {
+    "title": "Average Earnings Index 3m/y",
+    "country": "GBP",
+    "date": "2027-01-19T07:00:00.000Z",
+    "impact": "Medium",
+    "forecast": "",
+    "previous": "3.3%",
+    "actual": "",
+    "kiyas": "onceki"
+   },
+   {
+    "title": "Final CPI y/y",
+    "country": "EUR",
+    "date": "2027-01-19T11:00:00+01:00",
+    "impact": "Low",
+    "forecast": "",
+    "previous": "3.7%",
+    "actual": "",
+    "kiyas": "onceki"
+   },
+   {
+    "title": "CPI y/y",
+    "country": "GBP",
+    "date": "2027-01-20T07:00:00.000Z",
+    "impact": "High",
+    "forecast": "",
+    "previous": "3.6%",
+    "actual": "",
+    "kiyas": "onceki"
+   },
+   {
+    "title": "Core CPI y/y",
+    "country": "GBP",
+    "date": "2027-01-20T07:00:00.000Z",
+    "impact": "High",
+    "forecast": "",
+    "previous": "2.8%",
+    "actual": "",
+    "kiyas": "onceki"
+   },
+   {
+    "title": "Retail Sales m/m",
+    "country": "GBP",
+    "date": "2027-01-22T07:00:00.000Z",
+    "impact": "Medium",
+    "forecast": "",
+    "previous": "0.3%",
+    "actual": "",
+    "kiyas": "onceki"
+   },
+   {
+    "title": "Retail Sales m/m",
+    "country": "CAD",
+    "date": "2027-01-22T08:30:00-05:00",
+    "impact": "Medium",
+    "forecast": "",
+    "previous": "-1.0%",
+    "actual": "",
+    "kiyas": "onceki"
+   },
+   {
+    "title": "BoC Interest Rate Decision",
+    "country": "CAD",
+    "date": "2027-01-27T09:45:00-05:00",
+    "impact": "High",
+    "forecast": "",
+    "previous": "2.75%",
+    "actual": "",
+    "kiyas": "onceki"
+   },
+   {
+    "title": "GDP q/q",
+    "country": "EUR",
+    "date": "2027-01-29T11:00:00+01:00",
+    "impact": "Medium",
+    "forecast": "",
+    "previous": "0.4%",
+    "actual": "",
+    "kiyas": "onceki"
+   },
+   {
+    "title": "GDP m/m",
+    "country": "CAD",
+    "date": "2027-01-29T08:30:00-05:00",
+    "impact": "Medium",
+    "forecast": "",
+    "previous": "0.2%",
+    "actual": "",
+    "kiyas": "onceki"
+   },
+   {
+    "title": "Unemployment Rate",
+    "country": "EUR",
+    "date": "2027-02-01T11:00:00+01:00",
+    "impact": "Low",
+    "forecast": "",
+    "previous": "",
+    "actual": "",
+    "kiyas": "onceki"
+   },
+   {
+    "title": "CPI Flash Estimate y/y",
+    "country": "EUR",
+    "date": "2027-02-02T11:00:00+01:00",
+    "impact": "High",
+    "forecast": "",
+    "previous": "",
+    "actual": "",
+    "kiyas": "onceki"
+   },
+   {
+    "title": "Core CPI Flash Estimate y/y",
+    "country": "EUR",
+    "date": "2027-02-02T11:00:00+01:00",
+    "impact": "High",
+    "forecast": "",
+    "previous": "",
+    "actual": "",
+    "kiyas": "onceki"
+   },
+   {
+    "title": "Official Bank Rate",
+    "country": "GBP",
+    "date": "2027-02-04T12:00:00+00:00",
+    "impact": "High",
+    "forecast": "",
+    "previous": "4.00%",
+    "actual": "",
+    "kiyas": "onceki"
+   },
+   {
+    "title": "ECB Interest Rate Decision",
+    "country": "EUR",
+    "date": "2027-02-04T14:15:00+01:00",
+    "impact": "High",
+    "forecast": "",
+    "previous": "2.75%",
+    "actual": "",
+    "kiyas": "onceki"
+   }
+  ]
+ }
 }
