@@ -1,7 +1,7 @@
 {
  "surum": 1,
  "kaynak": "resmi",
- "uretildi": "2026-12-31T15:59:44.090Z",
+ "uretildi": "2027-01-01T00:48:08.055Z",
  "kapsam": [
   "USD"
  ],
@@ -118,12 +118,52 @@
    "kiyas": "onceki"
   },
   {
+   "title": "Fed Governor Barr Speaks",
+   "country": "USD",
+   "date": "2027-01-04T08:00:00-05:00",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "kiyas": "onceki"
+  },
+  {
+   "title": "Fed Governor Cook Speaks",
+   "country": "USD",
+   "date": "2027-01-04T14:30:00-05:00",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "kiyas": "onceki"
+  },
+  {
    "title": "JOLTS Job Openings",
    "country": "USD",
    "date": "2027-01-05T10:00:00-05:00",
    "impact": "Medium",
    "forecast": "",
    "previous": "7.74M",
+   "actual": "",
+   "kiyas": "onceki"
+  },
+  {
+   "title": "Fed Vice Chair Jefferson Speaks",
+   "country": "USD",
+   "date": "2027-01-06T09:25:00-05:00",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "kiyas": "onceki"
+  },
+  {
+   "title": "Fed Vice Chair Bowman Speaks",
+   "country": "USD",
+   "date": "2027-01-06T17:00:00-05:00",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
    "actual": "",
    "kiyas": "onceki"
   },
@@ -164,6 +204,16 @@
    "impact": "Low",
    "forecast": "",
    "previous": "-79B",
+   "actual": "",
+   "kiyas": "onceki"
+  },
+  {
+   "title": "Fed Vice Chair Jefferson Speaks",
+   "country": "USD",
+   "date": "2027-01-07T12:00:00-05:00",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
    "actual": "",
    "kiyas": "onceki"
   },
@@ -506,6 +556,36 @@
    "previous": "",
    "actual": "",
    "kiyas": "onceki"
+  },
+  {
+   "title": "Non-Farm Employment Change",
+   "country": "USD",
+   "date": "2027-02-05T08:30:00-05:00",
+   "impact": "High",
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "kiyas": "onceki"
+  },
+  {
+   "title": "Unemployment Rate",
+   "country": "USD",
+   "date": "2027-02-05T08:30:00-05:00",
+   "impact": "High",
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "kiyas": "onceki"
+  },
+  {
+   "title": "Average Hourly Earnings y/y",
+   "country": "USD",
+   "date": "2027-02-05T08:30:00-05:00",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "kiyas": "onceki"
   }
  ],
  "dunya": {
@@ -752,6 +832,26 @@
     "impact": "High",
     "forecast": "",
     "previous": "2.75%",
+    "actual": "",
+    "kiyas": "onceki"
+   },
+   {
+    "title": "Employment Change",
+    "country": "CAD",
+    "date": "2027-02-05T08:30:00-05:00",
+    "impact": "High",
+    "forecast": "",
+    "previous": "",
+    "actual": "",
+    "kiyas": "onceki"
+   },
+   {
+    "title": "Unemployment Rate",
+    "country": "CAD",
+    "date": "2027-02-05T08:30:00-05:00",
+    "impact": "High",
+    "forecast": "",
+    "previous": "",
     "actual": "",
     "kiyas": "onceki"
    }
